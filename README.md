@@ -27,25 +27,75 @@ flyrank-ai-fe-01/
 
 ## Development Workflow
 
-1. Manage the project using Git and GitHub.
-2. Follow Conventional Commits for Git commit messages.
-3. Use Claude Code as an AI development assistant.
-4. Review and improve project documentation with AI.
-5. Keep project documentation clear and up to date.
+1. Create or switch to a branch for your work:
+
+   ```bash
+   git checkout -b your-branch-name
+   ```
+
+2. Make the required changes in the project.
+
+3. Review your changes before committing:
+
+   ```bash
+   git status
+   git diff
+   ```
+
+4. Commit using [Conventional Commits](https://www.conventionalcommits.org/) with the format `type: description`:
+
+   ```bash
+   git commit -m "docs: improve README getting started section"
+   ```
+
+   Examples:
+
+   * `docs: improve README getting started section`
+   * `chore: add project configuration`
+
+5. Push your branch to GitHub:
+
+   ```bash
+   git push -u origin your-branch-name
+   ```
+
+For full development conventions, see [CLAUDE.md](CLAUDE.md).
 
 ## Getting Started
 
-Clone the repository:
+This repository is a documentation and workflow demo. There is no application to install or run yet.
 
-```bash
-git clone https://github.com/safuan36/flyrank-ai-fe-01.git
-```
+### Prerequisites
 
-Enter the project directory:
+* [Git](https://git-scm.com/) — required for cloning and version control
+* [VS Code](https://code.visualstudio.com/) — recommended editor
+* Node.js — listed in the tech stack for the assignment; not required until application code is added
 
-```bash
-cd flyrank-ai-fe-01
-```
+### Setup
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/safuan36/flyrank-ai-fe-01.git
+   ```
+
+2. Enter the project directory:
+
+   ```bash
+   cd flyrank-ai-fe-01
+   ```
+
+3. Open the folder in VS Code (or your preferred editor).
+
+4. Read [CLAUDE.md](CLAUDE.md) for project conventions and AI assistant guidelines.
+
+5. Verify Git is working:
+
+   ```bash
+   git status
+   ```
+
+   You should see a clean working tree with no errors.
 
 ## AI-Assisted Development
 
