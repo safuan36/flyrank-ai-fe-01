@@ -9,6 +9,8 @@ The purpose of this repository is to demonstrate a basic AI-assisted development
 ## Tech Stack
 
 * Node.js
+* React
+* Vite
 * Git
 * GitHub
 * VS Code
@@ -19,6 +21,15 @@ The purpose of this repository is to demonstrate a basic AI-assisted development
 
 ```text
 flyrank-ai-fe-01/
+├── public/
+│   └── vite.svg
+├── src/
+│   ├── App.jsx
+│   ├── index.css
+│   └── main.jsx
+├── index.html
+├── package.json
+├── vite.config.js
 ├── README.md
 ├── LICENSE
 ├── .gitignore
@@ -63,13 +74,11 @@ For full development conventions, see [CLAUDE.md](CLAUDE.md).
 
 ## Getting Started
 
-This repository is a documentation and workflow demo. There is no application to install or run yet.
-
 ### Prerequisites
 
+* [Node.js](https://nodejs.org/) (v18 or later recommended)
 * [Git](https://git-scm.com/) — required for cloning and version control
 * [VS Code](https://code.visualstudio.com/) — recommended editor
-* Node.js — listed in the tech stack for the assignment; not required until application code is added
 
 ### Setup
 
@@ -85,17 +94,21 @@ This repository is a documentation and workflow demo. There is no application to
    cd flyrank-ai-fe-01
    ```
 
-3. Open the folder in VS Code (or your preferred editor).
-
-4. Read [CLAUDE.md](CLAUDE.md) for project conventions and AI assistant guidelines.
-
-5. Verify Git is working:
+3. Install dependencies:
 
    ```bash
-   git status
+   npm install
    ```
 
-   You should see a clean working tree with no errors.
+4. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+   Open the URL shown in the terminal (usually `http://localhost:5173`).
+
+5. Read [CLAUDE.md](CLAUDE.md) for project conventions and AI assistant guidelines.
 
 ## AI-Assisted Development
 
