@@ -1,15 +1,155 @@
 :root {
+  color: #1d2939;
   font-family: system-ui, sans-serif;
   line-height: 1.5;
 }
 
-body {
-  margin: 0;
-  min-height: 100vh;
+* {
+  box-sizing: border-box;
 }
 
-main {
+body {
+  background: #f5f7fb;
+  margin: 0;
+  min-width: 0;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+.page-shell {
   display: grid;
-  place-content: center;
   min-height: 100vh;
+  padding: 1.5rem;
+  place-items: center;
+}
+
+.settings-card {
+  background: #fff;
+  border: 1px solid #d9e0eb;
+  border-radius: 1rem;
+  box-shadow: 0 0.75rem 2rem rgb(16 24 40 / 8%);
+  max-width: 38rem;
+  padding: clamp(1.5rem, 5vw, 2.5rem);
+  width: 100%;
+}
+
+.eyebrow {
+  color: #475467;
+  font-size: 0.875rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  margin: 0 0 0.25rem;
+  text-transform: uppercase;
+}
+
+h1 {
+  font-size: clamp(1.75rem, 5vw, 2.25rem);
+  line-height: 1.2;
+  margin: 0;
+}
+
+.intro {
+  color: #475467;
+  margin: 0.75rem 0 1.75rem;
+}
+
+form {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.form-field {
+  border: 0;
+  display: grid;
+  gap: 0.5rem;
+  margin: 0;
+  min-width: 0;
+  padding: 0;
+}
+
+label,
+legend {
+  font-weight: 650;
+}
+
+input[type='text'],
+input[type='email'] {
+  border: 1px solid #98a2b3;
+  border-radius: 0.5rem;
+  min-width: 0;
+  padding: 0.7rem 0.8rem;
+  width: 100%;
+}
+
+input:focus-visible,
+button:focus-visible {
+  outline: 3px solid #84adff;
+  outline-offset: 2px;
+}
+
+input[aria-invalid='true'] {
+  border-color: #b42318;
+}
+
+.radio-group {
+  display: grid;
+  gap: 0.65rem;
+}
+
+.radio-option {
+  align-items: center;
+  display: flex;
+  gap: 0.55rem;
+  overflow-wrap: anywhere;
+}
+
+.radio-option input {
+  accent-color: #155eef;
+  flex: 0 0 auto;
+}
+
+.field-error {
+  color: #b42318;
+  font-size: 0.875rem;
+  margin: 0;
+}
+
+button {
+  background: #155eef;
+  border: 1px solid #155eef;
+  border-radius: 0.5rem;
+  color: #fff;
+  cursor: pointer;
+  font-weight: 700;
+  justify-self: start;
+  padding: 0.7rem 1rem;
+}
+
+button:hover {
+  background: #004eeb;
+}
+
+.success-message {
+  background: #ecfdf3;
+  border-radius: 0.5rem;
+  color: #027a48;
+  margin: -0.25rem 0 0;
+  padding: 0.75rem;
+}
+
+@media (max-width: 30rem) {
+  .page-shell {
+    padding: 0.75rem;
+  }
+
+  .settings-card {
+    border-radius: 0.75rem;
+  }
+
+  button {
+    justify-self: stretch;
+  }
 }
